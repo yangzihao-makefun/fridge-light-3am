@@ -4,6 +4,8 @@ import os
 # one negotiated silence. The price of that silence is cake,
 # payable immediately, in the dark, standing up.
 # Revision: shredded cheese by the handful is the crime.
+# The light has seen worse and kept every secret.
+# Cake is simply the retainer for continued silence.
 LINE = (
     "The fridge light saw me at 3 a.m. eating shredded cheese by "
     "the handful and has agreed, for one more slice of cake, "
