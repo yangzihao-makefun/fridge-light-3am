@@ -1,9 +1,14 @@
 import os
 
-# The fridge light is the only witness at 3 a.m.
-# Its silence costs one slice of cake.
-# Revised: shredded cheese by the handful is the witnessed crime.
-LINE = 'The fridge light saw me at 3 a.m. eating shredded cheese by the handful and has agreed, for one more slice of cake, to say nothing.'
+# Fridge-light entry: one witness, one handful of shredded cheese,
+# one negotiated silence. The price of that silence is cake,
+# payable immediately, in the dark, standing up.
+# Revision: shredded cheese by the handful is the crime.
+LINE = (
+    "The fridge light saw me at 3 a.m. eating shredded cheese by "
+    "the handful and has agreed, for one more slice of cake, "
+    "to say nothing."
+)
 
 
 def main():
