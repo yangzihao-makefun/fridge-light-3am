@@ -1,0 +1,21 @@
+import os
+
+# The fridge light is the only witness at 3 a.m.
+# Its silence costs one slice of cake.
+# Revised: shredded cheese by the handful is the witnessed crime.
+LINE = 'The fridge light saw me at 3 a.m. eating shredded cheese by the handful and has agreed, for one more slice of cake, to say nothing.'
+
+
+def main():
+    out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    try:
+        os.makedirs(out, exist_ok=True)
+        with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
+            f.write(LINE + "\n")
+    except OSError:
+        pass
+    print(LINE)
+
+
+if __name__ == "__main__":
+    main()
